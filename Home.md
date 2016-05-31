@@ -2,9 +2,9 @@
 
 Aチーム
 https://github.com/EventManagerA
-
+Bチーム
+https://github.com/inuzori/phptraining
 Cチーム
 https://github.com/FQ-iwasaki/phptraning
-
 Dチーム
 https://github.com/hosoyamegumi/event
